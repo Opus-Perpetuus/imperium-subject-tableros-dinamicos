@@ -1,0 +1,61 @@
+{
+  "id": "subject-tableros-dinamicos.listar",
+  "ruta": "GET /dynamic-dashboard",
+  "esperado": "HTTP 200 con `Tableros dinámicos (ejemplo)`",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 15,
+  "body": {
+    "data": [
+      {
+        "id": "dynamic-_96a8972135414e41",
+        "name": "Tableros dinámicos (ejemplo)",
+        "description": "Registro semilla de la app. Sustituye al migrar desde Mongo.",
+        "is_active": true,
+        "state": null,
+        "ref": "seed-tableros-dinamicos",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": null,
+        "created_at": "2026-12-06T19:15:43.374Z",
+        "updated_at": "2026-12-06T19:15:43.374Z",
+        "is_global": null,
+        "widget_type": null,
+        "title": null,
+        "model_id": null,
+        "domain": null,
+        "fields": null,
+        "group_by": null,
+        "group_by_date_granularity": null,
+        "op": null,
+        "field": null,
+        "date_field": null,
+        "mode": null,
+        "relative": null,
+        "from": null,
+        "to": null,
+        "target_value": null,
+        "target_date": null,
+        "x": null,
+        "y": null,
+        "cols": null,
+        "rows": null,
+        "order": null,
+        "visible": null,
+        "widgets": null,
+        "feature_map_test": false
+      }
+    ],
+    "total_elementos": 1,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload",
+      "fields",
+      "widgets"
+    ]
+  },
+  "sin_sesion_status": 401
+}

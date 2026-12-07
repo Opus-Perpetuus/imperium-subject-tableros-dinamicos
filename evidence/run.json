@@ -1,0 +1,9 @@
+{
+  "feature": "tableros-dinamicos",
+  "action": "Launch con bun run local del commit e930d14 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3216; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/tableros-dinamicos.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-tableros-dinamicos). subject-tableros-dinamicos.listar GET /dynamic-dashboard vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/tableros-dinamicos/doctor.json",
+    "evidence/tableros-dinamicos/listar.json"
+  ]
+}
